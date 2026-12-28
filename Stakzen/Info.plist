@@ -33,5 +33,13 @@
 	<array>
 		<string>UIInterfaceOrientationPortrait</string>
 	</array>
+	<key>WebViewRegistrationURL</key>
+	<string>https://api.patchwood.space/api/v1/users/register</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Take a photo or video to attach to the web form.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Record sound in a video you attach to the web form.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Choose a photo or video to attach to the web form.</string>
 </dict>
 </plist>

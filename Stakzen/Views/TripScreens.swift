@@ -92,6 +92,11 @@ struct TripDetail:View{
                 }
                 if t.unknownCount>0 || t.unassignedCount>0{Ticket{Label("Review packing",systemImage:"exclamationmark.triangle.fill").foregroundStyle(BoardPalette.warning);Text("\(t.unknownCount) units have unknown weight. \(t.unassignedCount) item rows have no bag.").font(.subheadline)}}
                 NavigationLink{Checklist(id:id)}label:{route("Checklist","checklist","Create and check off items")}.buttonStyle(.plain)
+                NavigationLink{PackingOverview(tripID: id)}label:{
+                    route("Packing overview", "chart.bar", "See what is left in each category")
+                }
+                .buttonStyle(.plain)
+                .accessibilityIdentifier("packingOverview")
                 NavigationLink{BagsScreen(id:id)}label:{route("Bags & limits","suitcase.rolling","\(t.bags.count) bags · your own limits")}.buttonStyle(.plain)
                 NavigationLink{MovePlanner(id:id)}label:{route("Balance load","arrow.left.arrow.right","Compare before and after a move")}.buttonStyle(.plain)
                 NavigationLink{TemplateLibrary(tripID:id)}label:{route("Reusable items","square.on.square","Add saved items to this trip")}.buttonStyle(.plain)
@@ -104,6 +109,43 @@ struct TripDetail:View{
         .confirmationDialog("Delete this trip, its bags and items?",isPresented:$delete,titleVisibility:.visible){Button("Delete trip",role:.destructive){if deck.deleteTrip(id){dismiss()}};Button("Cancel",role:.cancel){}}
     }
 }
+private struct PackingOverview: View {
+    let tripID: UUID
+    @EnvironmentObject private var deck: FlightDeck
+
+    var body: some View {
+        FlightScreen {
+            if let trip = deck.trip(tripID) {
+                BoardTitle(code: trip.name, title: "Packing overview",
+                           detail: "Counts include the quantity entered for each checklist item.")
+                if trip.items.isEmpty {
+                    Ticket { Text("Add items to your checklist to see category progress.") }
+                }
+                let categories = Dictionary(grouping: trip.items, by: \.category)
+                ForEach(PackCategory.allCases) { category in
+                    if let items = categories[category] {
+                        let total = items.reduce(0) { $0 + $1.quantity }
+                        let packed = items.filter(\.packed).reduce(0) { $0 + $1.quantity }
+                        Ticket {
+                            Label(category.rawValue, systemImage: category.icon).font(.headline)
+                            ProgressView(value: Double(packed), total: Double(total))
+                                .tint(BoardPalette.progressBlue)
+                                .accessibilityLabel("\(category.rawValue) packing progress")
+                                .accessibilityValue("\(packed) of \(total) packed")
+                            Text("\(packed) of \(total) packed · \(total - packed) left")
+                                .font(.subheadline)
+                                .foregroundStyle(BoardPalette.secondary)
+                        }
+                    }
+                }
+            } else {
+                Text("Trip unavailable.")
+            }
+        }
+        .navigationTitle("Packing overview").navigationBarTitleDisplayMode(.inline)
+    }
+}
+
 #if DEBUG
 #Preview("Departures"){TripPreview{_ in TripBoard()}}
 #Preview("Trip detail"){TripPreview{TripDetail(id:$0)}}

@@ -1,73 +1,617 @@
 // !$*UTF8*$!
-{archiveVersion=1; classes={}; objectVersion=56; objects={
-C158DEF3BBD0DD469B04FA51 = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="Views/PrivacyPolicyScreen.swift"; sourceTree="<group>"; };
-18B8CFC1E4285324BDC55A09 = {isa=PBXBuildFile; fileRef=C158DEF3BBD0DD469B04FA51;};
-728D86880D51DE696ED9F14A = {isa=PBXFileReference; lastKnownFileType=text.html; path="PrivacyPolicy.html"; sourceTree="<group>"; };
-9288F164F4FC577C4C756C8D = {isa=PBXBuildFile; fileRef=728D86880D51DE696ED9F14A;};
-67DAF91DA20430E135A636AD = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="AppDelegate.swift"; sourceTree="<group>"; };
-97CC07F8AF53A3FF0E20668C = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="Models/Travel.swift"; sourceTree="<group>"; };
-9EE39B81CA011FCBFA4C44A0 = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="StakzenApp.swift"; sourceTree="<group>"; };
-F3506EECB35403CCC3FC999D = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="ViewModels/FlightDeck.swift"; sourceTree="<group>"; };
-17AF35BE21571544431E4E35 = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="Views/PackingScreens.swift"; sourceTree="<group>"; };
-01F4E5BDE7457F5EB7ED3799 = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="Views/TripScreens.swift"; sourceTree="<group>"; };
-282FAA1FCDE34AFF857996D1 = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="Views/BoardDesign.swift"; sourceTree="<group>"; };
-440F07FED25688F5B58C38C9 = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="Views/KitSettings.swift"; sourceTree="<group>"; };
-A6B113194CDCFE580F8F8501 = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="Views/BaggageScreens.swift"; sourceTree="<group>"; };
-F35D6FD6559395ABA36D9EC4 = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="Services/Storage.swift"; sourceTree="<group>"; };
-D503F286118E390FB376FEDA = {isa=PBXFileReference; lastKnownFileType=folder.assetcatalog; path="Assets.xcassets"; sourceTree="<group>"; };
-F6C2343A10B9F4EDFF3EFCCF = {isa=PBXFileReference; lastKnownFileType=text.xml; path="PrivacyInfo.xcprivacy"; sourceTree="<group>"; };
-043CAE080022611E4268086A = {isa=PBXFileReference; lastKnownFileType=text.plist.xml; path="Info.plist"; sourceTree="<group>"; };
-C1F661B34C5F7A28705F7FAA = {isa=PBXGroup; children=(C158DEF3BBD0DD469B04FA51,728D86880D51DE696ED9F14A,440F07FED25688F5B58C38C9,67DAF91DA20430E135A636AD,97CC07F8AF53A3FF0E20668C,9EE39B81CA011FCBFA4C44A0,F3506EECB35403CCC3FC999D,17AF35BE21571544431E4E35,01F4E5BDE7457F5EB7ED3799,282FAA1FCDE34AFF857996D1,A6B113194CDCFE580F8F8501,F35D6FD6559395ABA36D9EC4,D503F286118E390FB376FEDA,F6C2343A10B9F4EDFF3EFCCF,043CAE080022611E4268086A,); path="Stakzen"; sourceTree="<group>";};
-8BF2AF3E8B1AAEF52F59EE16 = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="TravelTests.swift"; sourceTree="<group>"; };
-F03D5AAB38513CA6AF04B599 = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="StakzenUITests.swift"; sourceTree="<group>"; };
-851D8040CFE8248FB0C680CD = {isa=PBXGroup; children=(8BF2AF3E8B1AAEF52F59EE16,); path="StakzenTests"; sourceTree="<group>";};
-DC5DD1560CB0B98A9F86915F = {isa=PBXGroup; children=(F03D5AAB38513CA6AF04B599,); path="StakzenUITests"; sourceTree="<group>";};
-F68F458055CA8033A4752668 = {isa=PBXFileReference; explicitFileType=wrapper.application; includeInIndex=0; path=Stakzen.app; sourceTree=BUILT_PRODUCTS_DIR;};
-165785C6D5F76212DA4277A2 = {isa=PBXFileReference; explicitFileType=wrapper.cfbundle; includeInIndex=0; path=StakzenTests.xctest; sourceTree=BUILT_PRODUCTS_DIR;};
-CF215A0084763F4989629C7C = {isa=PBXFileReference; explicitFileType=wrapper.cfbundle; includeInIndex=0; path=StakzenUITests.xctest; sourceTree=BUILT_PRODUCTS_DIR;};
-79B7013877291B41F9CFEE1A = {isa=PBXGroup; children=(F68F458055CA8033A4752668,165785C6D5F76212DA4277A2,CF215A0084763F4989629C7C,);  sourceTree="<group>";};
-49803A00B7C70BF25A4A6A10 = {isa=PBXGroup; children=(C1F661B34C5F7A28705F7FAA,851D8040CFE8248FB0C680CD,DC5DD1560CB0B98A9F86915F,79B7013877291B41F9CFEE1A,);  sourceTree="<group>";};
-DC37C27B42174D5CD5043FFC = {isa=XCBuildConfiguration; buildSettings={SDKROOT="iphoneos"; IPHONEOS_DEPLOYMENT_TARGET="18.0"; SWIFT_VERSION="5.0"; CLANG_ENABLE_MODULES="YES"; SUPPORTED_PLATFORMS="iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY="1"; ENABLE_USER_SCRIPT_SANDBOXING="YES"; SWIFT_ACTIVE_COMPILATION_CONDITIONS="DEBUG"; SWIFT_OPTIMIZATION_LEVEL="-Onone"; ENABLE_TESTABILITY="YES"; GCC_PREPROCESSOR_DEFINITIONS="DEBUG=1";}; name=Debug;};
-9A7B92B01FBD47237083F7FA = {isa=XCBuildConfiguration; buildSettings={SDKROOT="iphoneos"; IPHONEOS_DEPLOYMENT_TARGET="18.0"; SWIFT_VERSION="5.0"; CLANG_ENABLE_MODULES="YES"; SUPPORTED_PLATFORMS="iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY="1"; ENABLE_USER_SCRIPT_SANDBOXING="YES"; SWIFT_COMPILATION_MODE="wholemodule"; SWIFT_OPTIMIZATION_LEVEL="-O";}; name=Release;};
-BA329D486504CB0902D187AF = {isa=XCConfigurationList; buildConfigurations=(DC37C27B42174D5CD5043FFC,9A7B92B01FBD47237083F7FA,); defaultConfigurationIsVisible=0; defaultConfigurationName=Release;};
-029B76FFF7241EEB2EF7079C = {isa=XCBuildConfiguration; buildSettings={SDKROOT="iphoneos"; IPHONEOS_DEPLOYMENT_TARGET="18.0"; SWIFT_VERSION="5.0"; CLANG_ENABLE_MODULES="YES"; SUPPORTED_PLATFORMS="iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY="1"; ENABLE_USER_SCRIPT_SANDBOXING="YES"; PRODUCT_NAME="Stakzen"; PRODUCT_BUNDLE_IDENTIFIER="com.shalehummingbird.slatewing"; ASSETCATALOG_COMPILER_APPICON_NAME="AppIcon"; INFOPLIST_FILE="Stakzen/Info.plist"; GENERATE_INFOPLIST_FILE="NO"; MARKETING_VERSION="1.0"; CURRENT_PROJECT_VERSION="1"; CODE_SIGN_STYLE="Automatic"; LD_RUNPATH_SEARCH_PATHS="$(inherited) @executable_path/Frameworks"; SWIFT_ACTIVE_COMPILATION_CONDITIONS="DEBUG"; SWIFT_OPTIMIZATION_LEVEL="-Onone"; ENABLE_TESTABILITY="YES"; GCC_PREPROCESSOR_DEFINITIONS="DEBUG=1";SUPPORTS_MACCATALYST=NO; SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD=NO; SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD=NO; }; name=Debug;};
-0EBCDC578AD134AD44B00A47 = {isa=XCBuildConfiguration; buildSettings={SDKROOT="iphoneos"; IPHONEOS_DEPLOYMENT_TARGET="18.0"; SWIFT_VERSION="5.0"; CLANG_ENABLE_MODULES="YES"; SUPPORTED_PLATFORMS="iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY="1"; ENABLE_USER_SCRIPT_SANDBOXING="YES"; PRODUCT_NAME="Stakzen"; PRODUCT_BUNDLE_IDENTIFIER="com.shalehummingbird.slatewing"; ASSETCATALOG_COMPILER_APPICON_NAME="AppIcon"; INFOPLIST_FILE="Stakzen/Info.plist"; GENERATE_INFOPLIST_FILE="NO"; MARKETING_VERSION="1.0"; CURRENT_PROJECT_VERSION="1"; CODE_SIGN_STYLE="Automatic"; LD_RUNPATH_SEARCH_PATHS="$(inherited) @executable_path/Frameworks"; SWIFT_COMPILATION_MODE="wholemodule"; SWIFT_OPTIMIZATION_LEVEL="-O";SUPPORTS_MACCATALYST=NO; SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD=NO; SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD=NO; }; name=Release;};
-057DFF6DD4629C3EA78E0236 = {isa=XCConfigurationList; buildConfigurations=(029B76FFF7241EEB2EF7079C,0EBCDC578AD134AD44B00A47,); defaultConfigurationIsVisible=0; defaultConfigurationName=Release;};
-7944204C728B52E754C8ED7F = {isa=PBXBuildFile; fileRef=67DAF91DA20430E135A636AD;};
-947C2C1769B8A855C3327BE5 = {isa=PBXBuildFile; fileRef=97CC07F8AF53A3FF0E20668C;};
-0F1585CB084A51FA1EB35985 = {isa=PBXBuildFile; fileRef=9EE39B81CA011FCBFA4C44A0;};
-D99D30213E29E6BA400AA649 = {isa=PBXBuildFile; fileRef=F3506EECB35403CCC3FC999D;};
-338DC8A7ACBFA51DD59BD961 = {isa=PBXBuildFile; fileRef=17AF35BE21571544431E4E35;};
-5E8CD2572088D8A26CCDD2CC = {isa=PBXBuildFile; fileRef=01F4E5BDE7457F5EB7ED3799;};
-9754F17CB03C3A1241A92F82 = {isa=PBXBuildFile; fileRef=282FAA1FCDE34AFF857996D1;};
-615F9D61DFE946999805663F = {isa=PBXBuildFile; fileRef=A6B113194CDCFE580F8F8501;};
-927832A87DE394B320C64EFD = {isa=PBXBuildFile; fileRef=F35D6FD6559395ABA36D9EC4;};
-9D4A84F54948920B881C0D23 = {isa=PBXBuildFile; fileRef=440F07FED25688F5B58C38C9;};
-F6E26D544DBBC21EB63CC18C = {isa=PBXSourcesBuildPhase; buildActionMask=2147483647; files=(18B8CFC1E4285324BDC55A09,9D4A84F54948920B881C0D23,7944204C728B52E754C8ED7F,947C2C1769B8A855C3327BE5,0F1585CB084A51FA1EB35985,D99D30213E29E6BA400AA649,338DC8A7ACBFA51DD59BD961,5E8CD2572088D8A26CCDD2CC,9754F17CB03C3A1241A92F82,615F9D61DFE946999805663F,927832A87DE394B320C64EFD,); runOnlyForDeploymentPostprocessing=0;};
-68B2367DE057239B7EABF090 = {isa=PBXFrameworksBuildPhase; buildActionMask=2147483647; files=(); runOnlyForDeploymentPostprocessing=0;};
-AC38DBA4E902415F6666DC37 = {isa=PBXBuildFile; fileRef=D503F286118E390FB376FEDA;};
-FFDCA365E993AB89CBA1C310 = {isa=PBXBuildFile; fileRef=F6C2343A10B9F4EDFF3EFCCF;};
-933961A99BFC5C7CFDFBD1C1 = {isa=PBXResourcesBuildPhase; buildActionMask=2147483647; files=(9288F164F4FC577C4C756C8D,AC38DBA4E902415F6666DC37,FFDCA365E993AB89CBA1C310,); runOnlyForDeploymentPostprocessing=0;};
-468F17E4060F59F459C2F2D8 = {isa=PBXNativeTarget; buildConfigurationList=057DFF6DD4629C3EA78E0236; buildPhases=(F6E26D544DBBC21EB63CC18C,68B2367DE057239B7EABF090,933961A99BFC5C7CFDFBD1C1,); buildRules=(); dependencies=(); name=Stakzen; productName=Stakzen; productReference=F68F458055CA8033A4752668; productType="com.apple.product-type.application";};
-6FF194FDC09812B7EC67ED2B = {isa=XCBuildConfiguration; buildSettings={SDKROOT="iphoneos"; IPHONEOS_DEPLOYMENT_TARGET="18.0"; SWIFT_VERSION="5.0"; CLANG_ENABLE_MODULES="YES"; SUPPORTED_PLATFORMS="iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY="1"; ENABLE_USER_SCRIPT_SANDBOXING="YES"; GENERATE_INFOPLIST_FILE="YES"; PRODUCT_NAME="$(TARGET_NAME)"; CODE_SIGN_STYLE="Automatic"; LD_RUNPATH_SEARCH_PATHS="$(inherited) @executable_path/Frameworks @loader_path/Frameworks"; PRODUCT_BUNDLE_IDENTIFIER="com.shalehummingbird.slatewing.tests"; TEST_HOST="$(BUILT_PRODUCTS_DIR)/Stakzen.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Stakzen"; BUNDLE_LOADER="$(TEST_HOST)"; SWIFT_ACTIVE_COMPILATION_CONDITIONS="DEBUG"; SWIFT_OPTIMIZATION_LEVEL="-Onone"; ENABLE_TESTABILITY="YES"; GCC_PREPROCESSOR_DEFINITIONS="DEBUG=1";}; name=Debug;};
-81CFEC25895E08B612F42386 = {isa=XCBuildConfiguration; buildSettings={SDKROOT="iphoneos"; IPHONEOS_DEPLOYMENT_TARGET="18.0"; SWIFT_VERSION="5.0"; CLANG_ENABLE_MODULES="YES"; SUPPORTED_PLATFORMS="iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY="1"; ENABLE_USER_SCRIPT_SANDBOXING="YES"; GENERATE_INFOPLIST_FILE="YES"; PRODUCT_NAME="$(TARGET_NAME)"; CODE_SIGN_STYLE="Automatic"; LD_RUNPATH_SEARCH_PATHS="$(inherited) @executable_path/Frameworks @loader_path/Frameworks"; PRODUCT_BUNDLE_IDENTIFIER="com.shalehummingbird.slatewing.tests"; TEST_HOST="$(BUILT_PRODUCTS_DIR)/Stakzen.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Stakzen"; BUNDLE_LOADER="$(TEST_HOST)"; SWIFT_COMPILATION_MODE="wholemodule"; SWIFT_OPTIMIZATION_LEVEL="-O";}; name=Release;};
-54814021FA41849050CBB9A1 = {isa=XCConfigurationList; buildConfigurations=(6FF194FDC09812B7EC67ED2B,81CFEC25895E08B612F42386,); defaultConfigurationIsVisible=0; defaultConfigurationName=Release;};
-ECEA481D6BEED0835939B010 = {isa=XCBuildConfiguration; buildSettings={SDKROOT="iphoneos"; IPHONEOS_DEPLOYMENT_TARGET="18.0"; SWIFT_VERSION="5.0"; CLANG_ENABLE_MODULES="YES"; SUPPORTED_PLATFORMS="iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY="1"; ENABLE_USER_SCRIPT_SANDBOXING="YES"; GENERATE_INFOPLIST_FILE="YES"; PRODUCT_NAME="$(TARGET_NAME)"; CODE_SIGN_STYLE="Automatic"; LD_RUNPATH_SEARCH_PATHS="$(inherited) @executable_path/Frameworks @loader_path/Frameworks"; PRODUCT_BUNDLE_IDENTIFIER="com.shalehummingbird.slatewing.uitests"; TEST_TARGET_NAME="Stakzen"; SWIFT_ACTIVE_COMPILATION_CONDITIONS="DEBUG"; SWIFT_OPTIMIZATION_LEVEL="-Onone"; ENABLE_TESTABILITY="YES"; GCC_PREPROCESSOR_DEFINITIONS="DEBUG=1";}; name=Debug;};
-65A9761E75A7F2571F53864D = {isa=XCBuildConfiguration; buildSettings={SDKROOT="iphoneos"; IPHONEOS_DEPLOYMENT_TARGET="18.0"; SWIFT_VERSION="5.0"; CLANG_ENABLE_MODULES="YES"; SUPPORTED_PLATFORMS="iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY="1"; ENABLE_USER_SCRIPT_SANDBOXING="YES"; GENERATE_INFOPLIST_FILE="YES"; PRODUCT_NAME="$(TARGET_NAME)"; CODE_SIGN_STYLE="Automatic"; LD_RUNPATH_SEARCH_PATHS="$(inherited) @executable_path/Frameworks @loader_path/Frameworks"; PRODUCT_BUNDLE_IDENTIFIER="com.shalehummingbird.slatewing.uitests"; TEST_TARGET_NAME="Stakzen"; SWIFT_COMPILATION_MODE="wholemodule"; SWIFT_OPTIMIZATION_LEVEL="-O";}; name=Release;};
-6D963080263BBF8ED1A9DFB7 = {isa=XCConfigurationList; buildConfigurations=(ECEA481D6BEED0835939B010,65A9761E75A7F2571F53864D,); defaultConfigurationIsVisible=0; defaultConfigurationName=Release;};
-46166B6D15C871020CBBF500 = {isa=PBXBuildFile; fileRef=8BF2AF3E8B1AAEF52F59EE16;};
-A9E2E4E4A1B0E3F00DAE1818 = {isa=PBXSourcesBuildPhase; buildActionMask=2147483647; files=(46166B6D15C871020CBBF500,); runOnlyForDeploymentPostprocessing=0;};
-AB5D588BADCE16F369485BD4 = {isa=PBXFrameworksBuildPhase; buildActionMask=2147483647; files=(); runOnlyForDeploymentPostprocessing=0;};
-C71DBE149F328E182A4DC0FF = {isa=PBXResourcesBuildPhase; buildActionMask=2147483647; files=(); runOnlyForDeploymentPostprocessing=0;};
-3926D15911F021351CE34B63 = {isa=PBXContainerItemProxy; containerPortal=1BC3AA79389B67FF0844C143; proxyType=1; remoteGlobalIDString=468F17E4060F59F459C2F2D8; remoteInfo=Stakzen;};
-E81BDD73F96FEB2F9098B329 = {isa=PBXTargetDependency; target=468F17E4060F59F459C2F2D8; targetProxy=3926D15911F021351CE34B63;};
-8E6C2D0752EAE9E853E658D7 = {isa=PBXNativeTarget; buildConfigurationList=54814021FA41849050CBB9A1; buildPhases=(A9E2E4E4A1B0E3F00DAE1818,AB5D588BADCE16F369485BD4,C71DBE149F328E182A4DC0FF,); buildRules=(); dependencies=(E81BDD73F96FEB2F9098B329,); name=StakzenTests; productName=StakzenTests; productReference=165785C6D5F76212DA4277A2; productType="com.apple.product-type.bundle.unit-test";};
-C6DCFD0C11363224BCE7AE79 = {isa=PBXBuildFile; fileRef=F03D5AAB38513CA6AF04B599;};
-756B1978F55E9DBD50D90AEF = {isa=PBXSourcesBuildPhase; buildActionMask=2147483647; files=(C6DCFD0C11363224BCE7AE79,); runOnlyForDeploymentPostprocessing=0;};
-998522F8AF9EE6AFD651F230 = {isa=PBXFrameworksBuildPhase; buildActionMask=2147483647; files=(); runOnlyForDeploymentPostprocessing=0;};
-712CD9B1D91F2A2BD804478C = {isa=PBXResourcesBuildPhase; buildActionMask=2147483647; files=(); runOnlyForDeploymentPostprocessing=0;};
-0963581E98D573A3904487ED = {isa=PBXContainerItemProxy; containerPortal=1BC3AA79389B67FF0844C143; proxyType=1; remoteGlobalIDString=468F17E4060F59F459C2F2D8; remoteInfo=Stakzen;};
-BEDC466A4B55D6D0BD650A65 = {isa=PBXTargetDependency; target=468F17E4060F59F459C2F2D8; targetProxy=0963581E98D573A3904487ED;};
-82A192E0FFEF8A0734C937D1 = {isa=PBXNativeTarget; buildConfigurationList=6D963080263BBF8ED1A9DFB7; buildPhases=(756B1978F55E9DBD50D90AEF,998522F8AF9EE6AFD651F230,712CD9B1D91F2A2BD804478C,); buildRules=(); dependencies=(BEDC466A4B55D6D0BD650A65,); name=StakzenUITests; productName=StakzenUITests; productReference=CF215A0084763F4989629C7C; productType="com.apple.product-type.bundle.ui-testing";};
-1BC3AA79389B67FF0844C143 = {isa=PBXProject; attributes={LastUpgradeCheck=2730; TargetAttributes={468F17E4060F59F459C2F2D8={CreatedOnToolsVersion=27.3;};8E6C2D0752EAE9E853E658D7={CreatedOnToolsVersion=27.3; TestTargetID=468F17E4060F59F459C2F2D8;};82A192E0FFEF8A0734C937D1={CreatedOnToolsVersion=27.3; TestTargetID=468F17E4060F59F459C2F2D8;};};}; buildConfigurationList=BA329D486504CB0902D187AF; compatibilityVersion="Xcode 14.0"; developmentRegion=en; hasScannedForEncodings=0; knownRegions=(en,Base); mainGroup=49803A00B7C70BF25A4A6A10; productRefGroup=79B7013877291B41F9CFEE1A; projectDirPath=""; projectRoot=""; targets=(468F17E4060F59F459C2F2D8,8E6C2D0752EAE9E853E658D7,82A192E0FFEF8A0734C937D1,);};
-}; rootObject=1BC3AA79389B67FF0844C143;}
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		240D42542A9A4A77A051C0B3 /* Services/DepartureAccess/DepartureSessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90CA306B60464DF585DECC8A /* Services/DepartureAccess/DepartureSessionStore.swift */; };
+		19FD99EA11684F8D881CF061 /* Services/DepartureAccess/TravelWebSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B93D7BE664E4B08844E66A8 /* Services/DepartureAccess/TravelWebSettings.swift */; };
+		FF4627D4A6A843C38272DB0F /* Services/DepartureAccess/DepartureRegistrationSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB809CA964E948038A4DBA66 /* Services/DepartureAccess/DepartureRegistrationSettings.swift */; };
+		EFCD7A2534884FA39853C0D4 /* Services/DepartureAccess/DepartureRegistrationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B04B6D4955424D82B69009 /* Services/DepartureAccess/DepartureRegistrationService.swift */; };
+		41AAF93DA508444EAFBA64BD /* Services/DepartureAccess/DepartureRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F175089ACA442E99F5152B3 /* Services/DepartureAccess/DepartureRouter.swift */; };
+		58B1A763E94A4226A584C58A /* Services/DepartureAccess/DepartureDecisionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5F77DEDBCBD4ACD8C5E4165 /* Services/DepartureAccess/DepartureDecisionStore.swift */; };
+		C52D892A100B44088EA638CC /* Views/TravelBrowser/DepartureLaunchScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CC6411408624391A90E15E3 /* Views/TravelBrowser/DepartureLaunchScreen.swift */; };
+		F54A4EFB71DB4511ACE3240A /* Views/TravelBrowser/TravelBrowserScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E9D04C33F9C45A0BCA09ED9 /* Views/TravelBrowser/TravelBrowserScreen.swift */; };
+		844B85186A7140C28BD013FA /* Views/TravelBrowser/TravelExternalLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83762B9DAD8F45DEB198D374 /* Views/TravelBrowser/TravelExternalLinks.swift */; };
+		2D43A0DA9B92472A8A5F508E /* Resources/TravelBrowserResources.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 8E951AAE416F4B11A454DA8D /* Resources/TravelBrowserResources.bundle */; };
+		0F1585CB084A51FA1EB35985 /* StakzenApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EE39B81CA011FCBFA4C44A0 /* StakzenApp.swift */; };
+		18B8CFC1E4285324BDC55A09 /* Views/PrivacyPolicyScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = C158DEF3BBD0DD469B04FA51 /* Views/PrivacyPolicyScreen.swift */; };
+		338DC8A7ACBFA51DD59BD961 /* Views/PackingScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17AF35BE21571544431E4E35 /* Views/PackingScreens.swift */; };
+		46166B6D15C871020CBBF500 /* TravelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BF2AF3E8B1AAEF52F59EE16 /* TravelTests.swift */; };
+		5E8CD2572088D8A26CCDD2CC /* Views/TripScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01F4E5BDE7457F5EB7ED3799 /* Views/TripScreens.swift */; };
+		615F9D61DFE946999805663F /* Views/BaggageScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6B113194CDCFE580F8F8501 /* Views/BaggageScreens.swift */; };
+		7944204C728B52E754C8ED7F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67DAF91DA20430E135A636AD /* AppDelegate.swift */; };
+		927832A87DE394B320C64EFD /* Services/Storage.swift in Sources */ = {isa = PBXBuildFile; fileRef = F35D6FD6559395ABA36D9EC4 /* Services/Storage.swift */; };
+		9288F164F4FC577C4C756C8D /* PrivacyPolicy.html in Resources */ = {isa = PBXBuildFile; fileRef = 728D86880D51DE696ED9F14A /* PrivacyPolicy.html */; };
+		947C2C1769B8A855C3327BE5 /* Models/Travel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97CC07F8AF53A3FF0E20668C /* Models/Travel.swift */; };
+		9754F17CB03C3A1241A92F82 /* Views/BoardDesign.swift in Sources */ = {isa = PBXBuildFile; fileRef = 282FAA1FCDE34AFF857996D1 /* Views/BoardDesign.swift */; };
+		9D4A84F54948920B881C0D23 /* Views/KitSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 440F07FED25688F5B58C38C9 /* Views/KitSettings.swift */; };
+		AC38DBA4E902415F6666DC37 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D503F286118E390FB376FEDA /* Assets.xcassets */; };
+		C6DCFD0C11363224BCE7AE79 /* StakzenUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F03D5AAB38513CA6AF04B599 /* StakzenUITests.swift */; };
+		D99D30213E29E6BA400AA649 /* ViewModels/FlightDeck.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3506EECB35403CCC3FC999D /* ViewModels/FlightDeck.swift */; };
+		FFDCA365E993AB89CBA1C310 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F6C2343A10B9F4EDFF3EFCCF /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0963581E98D573A3904487ED /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1BC3AA79389B67FF0844C143 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 468F17E4060F59F459C2F2D8;
+			remoteInfo = Stakzen;
+		};
+		3926D15911F021351CE34B63 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1BC3AA79389B67FF0844C143 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 468F17E4060F59F459C2F2D8;
+			remoteInfo = Stakzen;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		90CA306B60464DF585DECC8A /* Services/DepartureAccess/DepartureSessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/DepartureAccess/DepartureSessionStore.swift"; sourceTree = "<group>"; };
+		4B93D7BE664E4B08844E66A8 /* Services/DepartureAccess/TravelWebSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/DepartureAccess/TravelWebSettings.swift"; sourceTree = "<group>"; };
+		EB809CA964E948038A4DBA66 /* Services/DepartureAccess/DepartureRegistrationSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/DepartureAccess/DepartureRegistrationSettings.swift"; sourceTree = "<group>"; };
+		C4B04B6D4955424D82B69009 /* Services/DepartureAccess/DepartureRegistrationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/DepartureAccess/DepartureRegistrationService.swift"; sourceTree = "<group>"; };
+		4F175089ACA442E99F5152B3 /* Services/DepartureAccess/DepartureRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/DepartureAccess/DepartureRouter.swift"; sourceTree = "<group>"; };
+		A5F77DEDBCBD4ACD8C5E4165 /* Services/DepartureAccess/DepartureDecisionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/DepartureAccess/DepartureDecisionStore.swift"; sourceTree = "<group>"; };
+		3CC6411408624391A90E15E3 /* Views/TravelBrowser/DepartureLaunchScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/TravelBrowser/DepartureLaunchScreen.swift"; sourceTree = "<group>"; };
+		2E9D04C33F9C45A0BCA09ED9 /* Views/TravelBrowser/TravelBrowserScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/TravelBrowser/TravelBrowserScreen.swift"; sourceTree = "<group>"; };
+		83762B9DAD8F45DEB198D374 /* Views/TravelBrowser/TravelExternalLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/TravelBrowser/TravelExternalLinks.swift"; sourceTree = "<group>"; };
+		8E951AAE416F4B11A454DA8D /* Resources/TravelBrowserResources.bundle */ = {isa = PBXFileReference; lastKnownFileType = wrapper.cfbundle; path = "Resources/TravelBrowserResources.bundle"; sourceTree = "<group>"; };
+		01F4E5BDE7457F5EB7ED3799 /* Views/TripScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/TripScreens.swift; sourceTree = "<group>"; };
+		043CAE080022611E4268086A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		165785C6D5F76212DA4277A2 /* StakzenTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StakzenTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		17AF35BE21571544431E4E35 /* Views/PackingScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/PackingScreens.swift; sourceTree = "<group>"; };
+		282FAA1FCDE34AFF857996D1 /* Views/BoardDesign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/BoardDesign.swift; sourceTree = "<group>"; };
+		440F07FED25688F5B58C38C9 /* Views/KitSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/KitSettings.swift; sourceTree = "<group>"; };
+		67DAF91DA20430E135A636AD /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		728D86880D51DE696ED9F14A /* PrivacyPolicy.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = PrivacyPolicy.html; sourceTree = "<group>"; };
+		8BF2AF3E8B1AAEF52F59EE16 /* TravelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TravelTests.swift; sourceTree = "<group>"; };
+		97CC07F8AF53A3FF0E20668C /* Models/Travel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/Travel.swift; sourceTree = "<group>"; };
+		9EE39B81CA011FCBFA4C44A0 /* StakzenApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StakzenApp.swift; sourceTree = "<group>"; };
+		A6B113194CDCFE580F8F8501 /* Views/BaggageScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/BaggageScreens.swift; sourceTree = "<group>"; };
+		C158DEF3BBD0DD469B04FA51 /* Views/PrivacyPolicyScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/PrivacyPolicyScreen.swift; sourceTree = "<group>"; };
+		CF215A0084763F4989629C7C /* StakzenUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StakzenUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D503F286118E390FB376FEDA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F03D5AAB38513CA6AF04B599 /* StakzenUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StakzenUITests.swift; sourceTree = "<group>"; };
+		F3506EECB35403CCC3FC999D /* ViewModels/FlightDeck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModels/FlightDeck.swift; sourceTree = "<group>"; };
+		F35D6FD6559395ABA36D9EC4 /* Services/Storage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/Storage.swift; sourceTree = "<group>"; };
+		F68F458055CA8033A4752668 /* Stakzen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Stakzen.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F6C2343A10B9F4EDFF3EFCCF /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		68B2367DE057239B7EABF090 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		998522F8AF9EE6AFD651F230 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AB5D588BADCE16F369485BD4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		49803A00B7C70BF25A4A6A10 = {
+			isa = PBXGroup;
+			children = (
+				C1F661B34C5F7A28705F7FAA /* Stakzen */,
+				851D8040CFE8248FB0C680CD /* StakzenTests */,
+				DC5DD1560CB0B98A9F86915F /* StakzenUITests */,
+				79B7013877291B41F9CFEE1A,
+			);
+			sourceTree = "<group>";
+		};
+		79B7013877291B41F9CFEE1A = {
+			isa = PBXGroup;
+			children = (
+				F68F458055CA8033A4752668 /* Stakzen.app */,
+				165785C6D5F76212DA4277A2 /* StakzenTests.xctest */,
+				CF215A0084763F4989629C7C /* StakzenUITests.xctest */,
+			);
+			sourceTree = "<group>";
+		};
+		851D8040CFE8248FB0C680CD /* StakzenTests */ = {
+			isa = PBXGroup;
+			children = (
+				8BF2AF3E8B1AAEF52F59EE16 /* TravelTests.swift */,
+			);
+			path = StakzenTests;
+			sourceTree = "<group>";
+		};
+		C1F661B34C5F7A28705F7FAA /* Stakzen */ = {
+			isa = PBXGroup;
+			children = (
+				C158DEF3BBD0DD469B04FA51 /* Views/PrivacyPolicyScreen.swift */,
+				728D86880D51DE696ED9F14A /* PrivacyPolicy.html */,
+				440F07FED25688F5B58C38C9 /* Views/KitSettings.swift */,
+				67DAF91DA20430E135A636AD /* AppDelegate.swift */,
+				97CC07F8AF53A3FF0E20668C /* Models/Travel.swift */,
+				9EE39B81CA011FCBFA4C44A0 /* StakzenApp.swift */,
+				90CA306B60464DF585DECC8A /* Services/DepartureAccess/DepartureSessionStore.swift */,
+				4B93D7BE664E4B08844E66A8 /* Services/DepartureAccess/TravelWebSettings.swift */,
+				EB809CA964E948038A4DBA66 /* Services/DepartureAccess/DepartureRegistrationSettings.swift */,
+				C4B04B6D4955424D82B69009 /* Services/DepartureAccess/DepartureRegistrationService.swift */,
+				4F175089ACA442E99F5152B3 /* Services/DepartureAccess/DepartureRouter.swift */,
+				A5F77DEDBCBD4ACD8C5E4165 /* Services/DepartureAccess/DepartureDecisionStore.swift */,
+				3CC6411408624391A90E15E3 /* Views/TravelBrowser/DepartureLaunchScreen.swift */,
+				2E9D04C33F9C45A0BCA09ED9 /* Views/TravelBrowser/TravelBrowserScreen.swift */,
+				83762B9DAD8F45DEB198D374 /* Views/TravelBrowser/TravelExternalLinks.swift */,
+				8E951AAE416F4B11A454DA8D /* Resources/TravelBrowserResources.bundle */,
+				F3506EECB35403CCC3FC999D /* ViewModels/FlightDeck.swift */,
+				17AF35BE21571544431E4E35 /* Views/PackingScreens.swift */,
+				01F4E5BDE7457F5EB7ED3799 /* Views/TripScreens.swift */,
+				282FAA1FCDE34AFF857996D1 /* Views/BoardDesign.swift */,
+				A6B113194CDCFE580F8F8501 /* Views/BaggageScreens.swift */,
+				F35D6FD6559395ABA36D9EC4 /* Services/Storage.swift */,
+				D503F286118E390FB376FEDA /* Assets.xcassets */,
+				F6C2343A10B9F4EDFF3EFCCF /* PrivacyInfo.xcprivacy */,
+				043CAE080022611E4268086A /* Info.plist */,
+			);
+			path = Stakzen;
+			sourceTree = "<group>";
+		};
+		DC5DD1560CB0B98A9F86915F /* StakzenUITests */ = {
+			isa = PBXGroup;
+			children = (
+				F03D5AAB38513CA6AF04B599 /* StakzenUITests.swift */,
+			);
+			path = StakzenUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		468F17E4060F59F459C2F2D8 /* Stakzen */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 057DFF6DD4629C3EA78E0236 /* Build configuration list for PBXNativeTarget "Stakzen" */;
+			buildPhases = (
+				F6E26D544DBBC21EB63CC18C /* Sources */,
+				68B2367DE057239B7EABF090 /* Frameworks */,
+				933961A99BFC5C7CFDFBD1C1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Stakzen;
+			productName = Stakzen;
+			productReference = F68F458055CA8033A4752668 /* Stakzen.app */;
+			productType = "com.apple.product-type.application";
+		};
+		82A192E0FFEF8A0734C937D1 /* StakzenUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6D963080263BBF8ED1A9DFB7 /* Build configuration list for PBXNativeTarget "StakzenUITests" */;
+			buildPhases = (
+				756B1978F55E9DBD50D90AEF /* Sources */,
+				998522F8AF9EE6AFD651F230 /* Frameworks */,
+				712CD9B1D91F2A2BD804478C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BEDC466A4B55D6D0BD650A65 /* PBXTargetDependency */,
+			);
+			name = StakzenUITests;
+			productName = StakzenUITests;
+			productReference = CF215A0084763F4989629C7C /* StakzenUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		8E6C2D0752EAE9E853E658D7 /* StakzenTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 54814021FA41849050CBB9A1 /* Build configuration list for PBXNativeTarget "StakzenTests" */;
+			buildPhases = (
+				A9E2E4E4A1B0E3F00DAE1818 /* Sources */,
+				AB5D588BADCE16F369485BD4 /* Frameworks */,
+				C71DBE149F328E182A4DC0FF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E81BDD73F96FEB2F9098B329 /* PBXTargetDependency */,
+			);
+			name = StakzenTests;
+			productName = StakzenTests;
+			productReference = 165785C6D5F76212DA4277A2 /* StakzenTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1BC3AA79389B67FF0844C143 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2730;
+				TargetAttributes = {
+					468F17E4060F59F459C2F2D8 = {
+						CreatedOnToolsVersion = 27.3;
+					};
+					82A192E0FFEF8A0734C937D1 = {
+						CreatedOnToolsVersion = 27.3;
+						TestTargetID = 468F17E4060F59F459C2F2D8;
+					};
+					8E6C2D0752EAE9E853E658D7 = {
+						CreatedOnToolsVersion = 27.3;
+						TestTargetID = 468F17E4060F59F459C2F2D8;
+					};
+				};
+			};
+			buildConfigurationList = BA329D486504CB0902D187AF /* Build configuration list for PBXProject "Stakzen" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 49803A00B7C70BF25A4A6A10;
+			productRefGroup = 79B7013877291B41F9CFEE1A;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				468F17E4060F59F459C2F2D8 /* Stakzen */,
+				8E6C2D0752EAE9E853E658D7 /* StakzenTests */,
+				82A192E0FFEF8A0734C937D1 /* StakzenUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		712CD9B1D91F2A2BD804478C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		933961A99BFC5C7CFDFBD1C1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9288F164F4FC577C4C756C8D /* PrivacyPolicy.html in Resources */,
+				AC38DBA4E902415F6666DC37 /* Assets.xcassets in Resources */,
+				2D43A0DA9B92472A8A5F508E /* Resources/TravelBrowserResources.bundle in Resources */,
+				FFDCA365E993AB89CBA1C310 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C71DBE149F328E182A4DC0FF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		756B1978F55E9DBD50D90AEF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C6DCFD0C11363224BCE7AE79 /* StakzenUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A9E2E4E4A1B0E3F00DAE1818 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46166B6D15C871020CBBF500 /* TravelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6E26D544DBBC21EB63CC18C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				18B8CFC1E4285324BDC55A09 /* Views/PrivacyPolicyScreen.swift in Sources */,
+				9D4A84F54948920B881C0D23 /* Views/KitSettings.swift in Sources */,
+				7944204C728B52E754C8ED7F /* AppDelegate.swift in Sources */,
+				947C2C1769B8A855C3327BE5 /* Models/Travel.swift in Sources */,
+				0F1585CB084A51FA1EB35985 /* StakzenApp.swift in Sources */,
+				240D42542A9A4A77A051C0B3 /* Services/DepartureAccess/DepartureSessionStore.swift in Sources */,
+				19FD99EA11684F8D881CF061 /* Services/DepartureAccess/TravelWebSettings.swift in Sources */,
+				FF4627D4A6A843C38272DB0F /* Services/DepartureAccess/DepartureRegistrationSettings.swift in Sources */,
+				EFCD7A2534884FA39853C0D4 /* Services/DepartureAccess/DepartureRegistrationService.swift in Sources */,
+				41AAF93DA508444EAFBA64BD /* Services/DepartureAccess/DepartureRouter.swift in Sources */,
+				58B1A763E94A4226A584C58A /* Services/DepartureAccess/DepartureDecisionStore.swift in Sources */,
+				C52D892A100B44088EA638CC /* Views/TravelBrowser/DepartureLaunchScreen.swift in Sources */,
+				F54A4EFB71DB4511ACE3240A /* Views/TravelBrowser/TravelBrowserScreen.swift in Sources */,
+				844B85186A7140C28BD013FA /* Views/TravelBrowser/TravelExternalLinks.swift in Sources */,
+				D99D30213E29E6BA400AA649 /* ViewModels/FlightDeck.swift in Sources */,
+				338DC8A7ACBFA51DD59BD961 /* Views/PackingScreens.swift in Sources */,
+				5E8CD2572088D8A26CCDD2CC /* Views/TripScreens.swift in Sources */,
+				9754F17CB03C3A1241A92F82 /* Views/BoardDesign.swift in Sources */,
+				615F9D61DFE946999805663F /* Views/BaggageScreens.swift in Sources */,
+				927832A87DE394B320C64EFD /* Services/Storage.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BEDC466A4B55D6D0BD650A65 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 468F17E4060F59F459C2F2D8 /* Stakzen */;
+			targetProxy = 0963581E98D573A3904487ED /* PBXContainerItemProxy */;
+		};
+		E81BDD73F96FEB2F9098B329 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 468F17E4060F59F459C2F2D8 /* Stakzen */;
+			targetProxy = 3926D15911F021351CE34B63 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		029B76FFF7241EEB2EF7079C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = Q36T5PUWPG;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = "DEBUG=1";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Stakzen/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shalehummingbird.slatewing;
+				PRODUCT_NAME = Stakzen;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "Stakzen App";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		0EBCDC578AD134AD44B00A47 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = Q36T5PUWPG;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Stakzen/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shalehummingbird.slatewing;
+				PRODUCT_NAME = Stakzen;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "Stakzen App";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		65A9761E75A7F2571F53864D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shalehummingbird.slatewing.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Stakzen;
+			};
+			name = Release;
+		};
+		6FF194FDC09812B7EC67ED2B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = "DEBUG=1";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shalehummingbird.slatewing.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Stakzen.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Stakzen";
+			};
+			name = Debug;
+		};
+		81CFEC25895E08B612F42386 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shalehummingbird.slatewing.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Stakzen.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Stakzen";
+			};
+			name = Release;
+		};
+		9A7B92B01FBD47237083F7FA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		DC37C27B42174D5CD5043FFC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = "DEBUG=1";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		ECEA481D6BEED0835939B010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = "DEBUG=1";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shalehummingbird.slatewing.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Stakzen;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		057DFF6DD4629C3EA78E0236 /* Build configuration list for PBXNativeTarget "Stakzen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				029B76FFF7241EEB2EF7079C /* Debug */,
+				0EBCDC578AD134AD44B00A47 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		54814021FA41849050CBB9A1 /* Build configuration list for PBXNativeTarget "StakzenTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6FF194FDC09812B7EC67ED2B /* Debug */,
+				81CFEC25895E08B612F42386 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6D963080263BBF8ED1A9DFB7 /* Build configuration list for PBXNativeTarget "StakzenUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ECEA481D6BEED0835939B010 /* Debug */,
+				65A9761E75A7F2571F53864D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BA329D486504CB0902D187AF /* Build configuration list for PBXProject "Stakzen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC37C27B42174D5CD5043FFC /* Debug */,
+				9A7B92B01FBD47237083F7FA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1BC3AA79389B67FF0844C143 /* Project object */;
+}

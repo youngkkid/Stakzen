@@ -3,8 +3,12 @@ import SwiftUI
     @UIApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
     @StateObject private var deck=FlightDeck()
     var body:some Scene{
-        WindowGroup{LaunchBoard().environmentObject(deck).environment(\.locale,Locale(identifier:"en_US")).preferredColorScheme(.dark).tint(BoardPalette.green)
-            .alert("Storage",isPresented:Binding(get:{deck.error != nil},set:{if !$0{deck.error=nil}})){Button("OK",role:.cancel){deck.error=nil}}message:{Text(deck.error ?? "")}}
+        WindowGroup{
+            DepartureLaunchScreen(loadingBackground: BoardPalette.background) {
+                LaunchBoard().environmentObject(deck).environment(\.locale,Locale(identifier:"en_US")).preferredColorScheme(.dark).tint(BoardPalette.green)
+                            .alert("Storage",isPresented:Binding(get:{deck.error != nil},set:{if !$0{deck.error=nil}})){Button("OK",role:.cancel){deck.error=nil}}message:{Text(deck.error ?? "")}
+            }
+        }
     }
 }
 struct LaunchBoard:View{

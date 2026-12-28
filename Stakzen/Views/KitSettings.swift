@@ -45,7 +45,7 @@ struct Settings:View{
                 Button { policy = .offline } label: { Text("Read offline").frame(minHeight:44,alignment:.leading).contentShape(Rectangle()) }.font(.subheadline).accessibilityIdentifier("privacyPolicyOffline")
                 Text("The optional online page opens when selected. Read the bundled copy without internet.").font(.caption).foregroundStyle(BoardPalette.secondary)
             }
-            Text("Stakzen 1.0").font(.caption.monospaced()).foregroundStyle(BoardPalette.secondary)
+            Text("Stakzen \(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "")").font(.caption.monospaced()).foregroundStyle(BoardPalette.secondary)
         }.navigationTitle("").navigationBarTitleDisplayMode(.inline)
         .sheet(item:$policy){PrivacyPolicyScreen(startOnline:$0 == .online)}
     }
